@@ -1,0 +1,12 @@
+#:schema node_modules/wrangler/config-schema.json
+name = "link"
+main = "src/worker.jsx"
+compatibility_date = "2024-07-24"
+compatibility_flags = ["nodejs_compat"]
+
+kv_namespaces = [
+  { binding = "SUBLINK_KV", id = "e0a31e5d9ba24c18a165076d6323be90" }
+]
+
+[assets]
+directory = "./public"
